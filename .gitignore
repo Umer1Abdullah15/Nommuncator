@@ -1,0 +1,45 @@
+# ── Documentation & reports (not needed in repo) ──────────────────────────────
+*.docx
+*.pdf
+
+# ── Dataset archives (too large; dataset lives on disk separately) ─────────────
+*.zip
+*.rar
+*.tar.gz
+
+# ── Trained model weights (large binary files) ────────────────────────────────
+*.h5
+*.keras
+*.pb
+saved_model/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Output run directories (contains large model binaries & plots per run) ────
+# Keep the outputs/ tree structure but ignore the actual model files inside it.
+# Comment these lines out if you DO want to commit your plots/results CSVs.
+outputs/
+outputs_aug/
